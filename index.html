@@ -1,8 +1,142 @@
-<html>
-    <head>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenidos a LegalTech</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Variables de color para un look tecnológico y legal (azul profundo y detalles modernos) */
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent-color: #38bdf8;
+            --accent-gradient: linear-gradient(135deg, #38bdf8, #818cf8);
+        }
 
-    </head>
-    <body>
-        Hola queridos/as alumnos/as
-    </body>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: var(--card-bg);
+            padding: 40px 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .container:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Icono conceptual: Balanza + Tecnología */
+        .icon-container {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 24px;
+            background: var(--accent-gradient);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+        }
+
+        .icon-container svg {
+            width: 40px;
+            height: 40px;
+            fill: var(--bg-color);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .highlight {
+            color: var(--text-main);
+            font-weight: 500;
+        }
+
+        /* Botón de acción con efecto de brillo */
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            background: var(--accent-gradient);
+            color: var(--bg-color);
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: opacity 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+            box-shadow: 0 0 15px rgba(56, 189, 248, 0.6);
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 0.85rem;
+            color: rgba(148, 163, 184, 0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="icon-container">
+            <svg viewBox="0 0 24 24">
+                <path d="M12 2A2 2 0 0 0 10 4V5H3 2V7H3L4.6 15.1C4.9 16.7 6.3 18 8 18H9V20H5V22H19V20H15V18H16C17.7 18 19.1 16.7 19.4 15.1L21 7H22V5H21 14V4A2 2 0 0 0 12 2M8 7H11V16H8C7.2 16 6.5 15.4 6.4 14.6L5.2 8.7C5.1 8.3 5.4 8 5.8 8H8M16 7H18.2C18.6 8 18.9 8.3 18.8 8.7L17.6 14.6C17.5 15.4 16.8 16 16 16V7M12 7H13V16H12V7Z"/>
+            </svg>
+        </div>
+
+        <h1>¡Bienvenidos, Alumnos!</h1>
+        
+        <p>
+            Nos complace recibirlos en el curso de <span class="highlight">LegalTech</span>. 
+            Aquí exploraremos la intersección entre el derecho y la tecnología, preparándolos para liderar la transformación digital del sector jurídico.
+        </p>
+
+        <a href="#" class="btn">Comenzar el Viaje</a>
+
+        <footer>
+            &copy; 2026 Curso de LegalTech • Innovación Jurídica
+        </footer>
+    </div>
+
+</body>
 </html>
